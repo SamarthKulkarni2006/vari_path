@@ -97,7 +97,7 @@ export default function HistoryPage() {
   const handleExportCSV = () => {
     if (visibleEntries.length === 0) return;
 
-    const headers = ["Index", "Gene", "HGVS", "Verdict", "Probability (%)", "Analyzed At"];
+    const headers = ["Index", "Gene", "HGVS", "Model Label", "Model Score (%)", "Analyzed At"];
     const rows = visibleEntries.map((e, idx) => [
       idx + 1,
       `"${e.gene}"`,
@@ -264,7 +264,7 @@ export default function HistoryPage() {
           <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xs">
             <div className="flex items-center justify-between">
               <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                Avg Probability
+                Avg Model Score
               </span>
               <Percent className="w-4 h-4 text-emerald-600" />
             </div>
@@ -348,7 +348,7 @@ export default function HistoryPage() {
                     : "border-slate-300 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800"
                 )}
               >
-                <span>Probability</span>
+                <span>Model score</span>
                 {sortField === "probability" ? (
                   sortOrder === "asc" ? <ArrowUp className="w-3 h-3" /> : <ArrowDown className="w-3 h-3" />
                 ) : (
@@ -428,7 +428,7 @@ export default function HistoryPage() {
                       {entry.hgvs}
                     </h4>
                     <span className="text-xs text-slate-500">
-                      Probability: <strong>{entry.probability.toFixed(1)}%</strong>
+                      Model score: <strong>{entry.probability.toFixed(1)}%</strong>
                     </span>
                   </div>
 

@@ -129,7 +129,7 @@ export const HistoryTable: React.FC<HistoryTableProps> = ({
                 Verdict
               </th>
               <th scope="col" className="py-3 px-4 w-44">
-                Probability
+                Model score
               </th>
               <th scope="col" className="py-3 px-4 text-right">
                 Actions

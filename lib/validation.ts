@@ -19,6 +19,9 @@ export function validateGene(gene: string): string | null {
     return "Gene symbol is required (e.g. TP53).";
   }
   const trimmed = gene.trim();
+  if (!["BRCA1", "TP53"].includes(trimmed.toUpperCase())) {
+    return "This model currently supports only BRCA1 and TP53.";
+  }
   if (trimmed.length < 2 || trimmed.length > 15) {
     return "Gene symbol must be between 2 and 15 characters.";
   }

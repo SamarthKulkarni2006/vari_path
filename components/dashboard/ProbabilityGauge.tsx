@@ -63,7 +63,7 @@ export const ProbabilityGauge: React.FC<ProbabilityGaugeProps> = ({
       aria-valuenow={Math.round(probability * 10) / 10}
       aria-valuemin={0}
       aria-valuemax={100}
-      aria-label={`Pathogenicity probability: ${probability.toFixed(1)} percent`}
+      aria-label={`Pathogenic-class model score: ${probability.toFixed(1)} percent`}
     >
       {/* Semicircle SVG */}
       <div className="relative w-56 h-32 flex items-end justify-center">
@@ -108,16 +108,16 @@ export const ProbabilityGauge: React.FC<ProbabilityGaugeProps> = ({
             {animatedProb.toFixed(1)}%
           </span>
           <span className="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 -mt-1">
-            Pathogenic Risk
+            Pathogenic-class model score
           </span>
         </div>
       </div>
 
       {/* Axis Extremes */}
       <div className="w-56 flex justify-between text-[11px] font-medium text-slate-500 dark:text-slate-400 px-2 mt-1">
-        <span className="text-emerald-600 dark:text-emerald-400 font-semibold">0% Benign</span>
+        <span className="text-emerald-600 dark:text-emerald-400 font-semibold">0% score</span>
         <span className="text-slate-400">50%</span>
-        <span className="text-red-600 dark:text-red-400 font-semibold">100% Pathogenic</span>
+        <span className="text-red-600 dark:text-red-400 font-semibold">100% score</span>
       </div>
 
       {/* 3-Zone Reference Bar with Indicator */}
@@ -138,31 +138,25 @@ export const ProbabilityGauge: React.FC<ProbabilityGaugeProps> = ({
             />
           </div>
 
-          {/* 3-Zone Bar */}
+          {/* Class threshold bar */}
           <div className="h-2.5 w-full rounded-full overflow-hidden flex shadow-inner">
             <div
-              className="h-full bg-emerald-500/80 transition-opacity"
-              style={{ width: "30%" }}
-              title="Benign Zone (0 - 30%)"
+              className="h-full bg-emerald-500/80"
+              style={{ width: "50%" }}
+              title="Benign model label below 50%"
             />
             <div
-              className="h-full bg-amber-500/80 transition-opacity"
-              style={{ width: "40%" }}
-              title="Uncertain Zone (30 - 70%)"
-            />
-            <div
-              className="h-full bg-red-500/80 transition-opacity"
-              style={{ width: "30%" }}
-              title="Pathogenic Zone (70 - 100%)"
+              className="h-full bg-red-500/80"
+              style={{ width: "50%" }}
+              title="Pathogenic model label at or above 50%"
             />
           </div>
         </div>
 
         {/* Zone Labels */}
         <div className="flex justify-between text-[10px] text-slate-400 px-0.5 mt-0.5 font-medium">
-          <span className="text-emerald-600 dark:text-emerald-400">Benign (&le;30%)</span>
-          <span className="text-amber-600 dark:text-amber-400">Uncertain</span>
-          <span className="text-red-600 dark:text-red-400">Pathogenic (&ge;70%)</span>
+          <span className="text-emerald-600 dark:text-emerald-400">Model label: benign</span>
+          <span className="text-red-600 dark:text-red-400">Model label: pathogenic</span>
         </div>
       </div>
     </div>

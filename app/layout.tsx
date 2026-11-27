@@ -1,20 +1,14 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./tailwind.css";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { SiteBackground } from "@/components/layout/SiteBackground";
 import { ToastContainer } from "@/components/ui/Toast";
 
-const inter = Inter({
-  subsets: ["latin"],
-  display: "swap"
-});
-
 export const metadata: Metadata = {
-  title: "VariPath — Clinical Genomics Missense Variant Pathogenicity Predictor",
+  title: "VariPath — Missense Variant Research Prototype",
   description:
-    "Machine Learning-Based Pathogenicity Prediction for Missense Genetic Variants. VTU BCS586 Mini Project. Clinical risk dashboard, biochemical red flags, and explainability.",
+    "Academic prototype using a Random Forest baseline to explore selected ClinVar missense variants. Not clinically validated.",
   keywords: [
     "genomics",
     "pathogenicity",
@@ -35,7 +29,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${inter.className} min-h-screen flex flex-col antialiased selection:bg-sky-500/20 selection:text-sky-950`}
+        className="font-sans min-h-screen flex flex-col antialiased selection:bg-sky-500/20 selection:text-sky-950"
       >
         <SiteBackground />
         <Navbar />

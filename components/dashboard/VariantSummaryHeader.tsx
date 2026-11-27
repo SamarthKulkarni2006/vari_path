@@ -33,7 +33,7 @@ export const VariantSummaryHeader: React.FC<VariantSummaryHeaderProps> = ({ resu
       <div className="space-y-2">
         <div className="flex items-center gap-2">
           <Badge variant="brand" size="sm">
-            Clinical Genomics Report
+            Research Prototype Result
           </Badge>
           <span className="text-xs text-slate-400">ID: {result.id.slice(0, 8)}</span>
         </div>

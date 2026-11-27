@@ -13,8 +13,8 @@ const STEPS = [
   "Feature Extraction",
   "Vector Normalization",
   "Model Inference",
-  "Explainability",
-  "Clinical Report"
+  "Prepare model input",
+  "Show research result"
 ];
 
 export const LoadingStepper: React.FC<LoadingStepperProps> = ({ isLoading }) => {
@@ -90,7 +90,7 @@ export const LoadingStepper: React.FC<LoadingStepperProps> = ({ isLoading }) => 
         </div>
 
         <p className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-700 text-[11px] text-slate-500 dark:text-slate-400 text-center">
-          Extracting physicochemical deltas, BLOSUM matrix score & XGBoost inference
+          Sending the variant to the Random Forest baseline and collecting its class score
         </p>
       </div>
     </div>

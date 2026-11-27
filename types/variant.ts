@@ -16,7 +16,6 @@ export interface BiochemicalFeatures {
   chargeAfter: "Positive" | "Negative" | "Neutral";
   chargeLabel: string;
   molecularWeightDelta: number;
-  relativePosition: number; // 0 to 1
 }
 
 export interface FeatureContribution {
@@ -36,7 +35,7 @@ export interface AnalysisResult {
   query: VariantQuery;
   hgvs: string;
   verdict: Verdict;
-  probability: number; // 0 to 100 (probability of pathogenic)
+  probability: number; // 0 to 100 (Random Forest pathogenic-class score; not calibrated)
   features: BiochemicalFeatures;
   redFlags: RedFlag[];
   contributions: FeatureContribution[];

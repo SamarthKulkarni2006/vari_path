@@ -70,7 +70,7 @@ export const Navbar: React.FC = () => {
               </span>
             </div>
             <p className="text-[11px] text-slate-600 dark:text-slate-300 hidden sm:block -mt-0.5">
-              Clinical Genomics Risk Prediction
+              Missense Variant Research Prototype
             </p>
           </div>
         </Link>

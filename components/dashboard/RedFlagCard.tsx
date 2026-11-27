@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import clsx from "clsx";
-import { Flag, Info, HelpCircle } from "lucide-react";
+import { Info, HelpCircle } from "lucide-react";
 
 export interface RedFlagCardProps {
   title: string;
@@ -44,6 +44,9 @@ export const RedFlagCard: React.FC<RedFlagCardProps> = ({
   };
 
   const currentSev = severityStyles[severity];
+  const magnitudeLabel = severity === "high"
+    ? "Large difference"
+    : severity === "medium" ? "Moderate difference" : "Small difference";
 
   return (
     <div
@@ -53,7 +56,7 @@ export const RedFlagCard: React.FC<RedFlagCardProps> = ({
       )}
     >
       <div>
-        {/* Header row: Title + Tooltip + Severity Flag */}
+          {/* Header row: title, tooltip, and descriptor magnitude */}
         <div className="flex items-start justify-between gap-2 mb-3">
           <div className="flex items-center gap-2">
             <span className="p-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
@@ -95,8 +98,8 @@ export const RedFlagCard: React.FC<RedFlagCardProps> = ({
               currentSev.badge
             )}
           >
-            <Flag className={clsx("w-3 h-3", currentSev.flagColor)} />
-            <span>{severity}</span>
+            <Info className={clsx("w-3 h-3", currentSev.flagColor)} />
+            <span>{magnitudeLabel}</span>
           </span>
         </div>
 

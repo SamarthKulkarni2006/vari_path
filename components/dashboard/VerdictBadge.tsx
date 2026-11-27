@@ -19,7 +19,7 @@ export const VerdictBadge: React.FC<VerdictBadgeProps> = ({
 
   const config = isPathogenic
     ? {
-        text: `Pathogenic · ${probability.toFixed(1)}% Probability`,
+        text: `Model label: Pathogenic · score ${probability.toFixed(1)}%`,
         styles:
           "bg-[#FEF2F2] text-[#DC2626] border-[#FCA5A5] dark:bg-red-950/40 dark:text-red-300 dark:border-red-800",
         Icon: ShieldAlert,
@@ -27,14 +27,14 @@ export const VerdictBadge: React.FC<VerdictBadgeProps> = ({
       }
     : isBenign
     ? {
-        text: `Benign · ${probability.toFixed(1)}% Probability`,
+        text: `Model label: Benign · score ${probability.toFixed(1)}%`,
         styles:
           "bg-[#F0FDF4] text-[#16A34A] border-[#86EFAC] dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800",
         Icon: ShieldCheck,
         glow: "shadow-emerald-500/10"
       }
     : {
-        text: `Uncertain Significance · ${probability.toFixed(1)}% Probability`,
+        text: `Model label: Uncertain · score ${probability.toFixed(1)}%`,
         styles:
           "bg-[#FFFBEB] text-[#D97706] border-[#FDE68A] dark:bg-amber-950/40 dark:text-amber-300 dark:border-amber-800",
         Icon: HelpCircle,

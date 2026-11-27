@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import clsx from "clsx";
-import { Dna, ArrowLeft, ShieldAlert, Sparkles, CheckCircle2, AlertTriangle, HelpCircle } from "lucide-react";
+import { Dna, ArrowLeft, Sparkles } from "lucide-react";
 import { AnalysisResult } from "@/types/variant";
 import { getLatestResult } from "@/lib/storage";
 import { Button } from "@/components/ui/Button";
@@ -54,7 +54,7 @@ export default function ResultsPage() {
             No Variant Analysis Found
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-sm mx-auto">
-            Please enter a missense genetic variant on the analysis form to view the complete clinical risk dashboard.
+            Enter a supported variant on the analysis form to view the model result.
           </p>
         </div>
         <Link href="/">
@@ -97,30 +97,22 @@ export default function ResultsPage() {
 
               <div className="space-y-1.5">
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">
-                  {verdict === "Pathogenic"
-                    ? "Predicted High Risk of Deleterious Functional Impact"
-                    : verdict === "Benign"
-                    ? "Predicted Low Risk / Functionally Tolerated"
-                    : "Variant of Uncertain Clinical Significance"}
+                  {`Random Forest model label: ${verdict}`}
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {verdict === "Pathogenic"
-                    ? "The machine learning classifier identified strong biophysical destabilization signals and evolutionary constraint violation. Classified under ACMG/AMP clinical risk triage guidelines."
-                    : verdict === "Benign"
-                    ? "Physicochemical properties, hydropathy, and charge neutrality remain conserved. The alteration is projected to preserve baseline protein functional integrity."
-                    : "Biochemical attributes exhibit conflicting signals. Additional functional essays and clinical segregation data are required before assigning definitive classification."}
+                  The score is the model's pathogenic-class output for this variant. It is not calibrated, clinically validated, or an ACMG/AMP classification; the biochemical descriptors below are context only and are not model explanations.
                 </p>
               </div>
 
               {/* Quick Summary Highlights */}
               <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
                 <div className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                  <span>Calibrated XGBoost Model</span>
+                  <span className="font-semibold">Model:</span>
+                  <span>Random Forest baseline</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                  <span>5 Physicochemical Vectors</span>
+                  <span>Selected ClinVar subset</span>
                 </div>
               </div>
             </div>
@@ -145,7 +137,7 @@ export default function ResultsPage() {
 
       {/* E) Clinical Note Box & Disclaimer */}
       <section className="animate-fade-in stagger-5 print-avoid-break">
-        <ClinicalNoteBox clinicalNote={clinicalNote} verdict={verdict} />
+        <ClinicalNoteBox clinicalNote={clinicalNote} />
       </section>
     </div>
   );

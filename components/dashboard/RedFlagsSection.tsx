@@ -1,5 +1,5 @@
 import React from "react";
-import { Zap, Droplets, Scale, Compass, Hash } from "lucide-react";
+import { Zap, Droplets, Scale, Hash } from "lucide-react";
 import { BiochemicalFeatures, RedFlag } from "@/types/variant";
 import { RedFlagCard } from "./RedFlagCard";
 
@@ -16,45 +16,43 @@ export const RedFlagsSection: React.FC<RedFlagsSectionProps> = ({
   const blosumFlag = redFlags.find((f) =>
     f.title.toLowerCase().includes("blosum")
   ) ?? {
-    title: "BLOSUM62 Substitution Score",
+    title: "BLOSUM62 substitution score",
     value: `${features.blosum62Score > 0 ? "+" : ""}${features.blosum62Score}.0`,
     label: features.blosumLabel,
     severity: (features.blosum62Score < -1 ? "high" : features.blosum62Score < 1 ? "medium" : "low") as "high" | "medium" | "low",
-    description: "Relative log-odds substitution frequency across homologous protein domains."
+    description: "A sequence-alignment score for this amino-acid substitution."
   };
 
   const hydroFlag = redFlags.find((f) =>
     f.title.toLowerCase().includes("hydropathy")
   ) ?? {
-    title: "Δ Hydropathy (Kyte-Doolittle)",
+    title: "Hydropathy difference (Kyte-Doolittle)",
     value: `${features.hydropathyDelta > 0 ? "+" : ""}${features.hydropathyDelta.toFixed(1)}`,
     label: features.hydropathyLabel,
     severity: (Math.abs(features.hydropathyDelta) >= 3 ? "high" : Math.abs(features.hydropathyDelta) >= 1.5 ? "medium" : "low") as "high" | "medium" | "low",
-    description: "Net change in residue hydrophobicity affecting fold stability and solubility."
+    description: "Difference between the residues on the Kyte-Doolittle hydropathy scale."
   };
 
   const chargeFlag = redFlags.find((f) =>
     f.title.toLowerCase().includes("charge")
   ) ?? {
-    title: "Electrostatic Change",
+    title: "Charge difference",
     value: `${features.chargeBefore} → ${features.chargeAfter}`,
     label: features.chargeLabel,
     severity: (features.chargeBefore !== features.chargeAfter ? "medium" : "low") as "high" | "medium" | "low",
-    description: "Alteration in net formal charge impacting salt-bridge and ionic interactions."
+    description: "Residue charge categories at approximately pH 7."
   };
 
   const mwDeltaStr = `${features.molecularWeightDelta > 0 ? "+" : ""}${features.molecularWeightDelta.toFixed(2)} Da`;
-  const relPosPct = Math.round(features.relativePosition * 100);
-
   return (
     <section className="space-y-4">
       <div className="flex items-center justify-between">
         <div>
           <h2 className="text-base font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <span>Biochemical Red Flags</span>
+            <span>Biochemical descriptors</span>
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Key physicochemical and evolutionary deviations identified at this locus
+            Calculated from residue properties; these descriptors are not explanations of the model output.
           </p>
         </div>
       </div>
@@ -69,7 +67,7 @@ export const RedFlagsSection: React.FC<RedFlagsSectionProps> = ({
           description={blosumFlag.description}
           severity={blosumFlag.severity}
           icon={<Hash className="w-4 h-4 text-emerald-600" />}
-          tooltipText="BLOSUM62 quantifies how often these two amino acids swap across natural evolution. Negative scores reflect rare, disruptive mutations."
+          tooltipText="BLOSUM62 is a sequence-alignment score for an amino-acid substitution. It is not used by the Random Forest model."
         />
 
         {/* Card 2: Hydropathy */}
@@ -80,7 +78,7 @@ export const RedFlagsSection: React.FC<RedFlagsSectionProps> = ({
           description={hydroFlag.description}
           severity={hydroFlag.severity}
           icon={<Droplets className="w-4 h-4 text-blue-600" />}
-          tooltipText="Kyte-Doolittle scale measures residue water affinity. Major positive or negative shifts frequently destabilize protein folding cores."
+          tooltipText="This is the difference between the residues' values on the Kyte-Doolittle hydropathy scale."
         />
 
         {/* Card 3: Electrostatic Change */}
@@ -91,12 +89,12 @@ export const RedFlagsSection: React.FC<RedFlagsSectionProps> = ({
           description={chargeFlag.description}
           severity={chargeFlag.severity}
           icon={<Zap className="w-4 h-4 text-amber-500" />}
-          tooltipText="Tracks ionization at pH 7.0. Swapping charged and uncharged residues disrupts catalytic active sites and electrostatic networks."
+          tooltipText="Shows the residue charge categories used by this app at approximately pH 7. It is not a clinical interpretation."
         />
       </div>
 
-      {/* Stat Tiles: Δ Molecular Weight and Relative Residue Position */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {/* Molecular-weight descriptor */}
+      <div className="grid grid-cols-1 gap-4">
         {/* Δ Molecular Weight */}
         <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs flex items-center justify-between">
           <div className="flex items-center gap-3">
@@ -117,36 +115,6 @@ export const RedFlagsSection: React.FC<RedFlagsSectionProps> = ({
               ? "Steric volume disparity"
               : "Moderate steric footprint"}
           </span>
-        </div>
-
-        {/* Relative Residue Position */}
-        <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs flex flex-col justify-between gap-2">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <span className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-                <Compass className="w-4 h-4 text-purple-600" />
-              </span>
-              <div>
-                <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider block">
-                  Relative Residue Position
-                </span>
-                <span className="text-lg font-bold text-slate-900 dark:text-white">
-                  {relPosPct}% along sequence
-                </span>
-              </div>
-            </div>
-            <span className="text-xs font-mono font-medium text-slate-500 dark:text-slate-400">
-              {features.relativePosition.toFixed(2)}
-            </span>
-          </div>
-
-          {/* Thin progress bar */}
-          <div className="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
-            <div
-              className="bg-purple-600 dark:bg-purple-500 h-full rounded-full transition-all duration-500"
-              style={{ width: `${relPosPct}%` }}
-            />
-          </div>
         </div>
       </div>
     </section>

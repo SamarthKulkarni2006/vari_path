@@ -211,7 +211,7 @@ export const VariantForm: React.FC = () => {
                 id="desc-gene"
                 className="mt-1 text-[11px] text-slate-500 dark:text-slate-400"
               >
-                HGNC symbol (e.g. TP53, BRCA1, EGFR, KRAS)
+                Supported by this baseline: TP53 or BRCA1
               </p>
             )}
           </div>
