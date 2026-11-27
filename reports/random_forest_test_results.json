@@ -1,0 +1,43 @@
+{
+  "model": "Random Forest",
+  "scikit_learn_version": "1.9.1",
+  "train_rows": 811,
+  "test_rows": 203,
+  "positive_label": "pathogenic",
+  "metrics": {
+    "accuracy": 0.8325123152709359,
+    "balanced_accuracy": 0.8337231968810916,
+    "precision_pathogenic": 0.801980198019802,
+    "recall_pathogenic": 0.8526315789473684,
+    "f1_pathogenic": 0.826530612244898,
+    "roc_auc_pathogenic": 0.9
+  },
+  "confusion_matrix": {
+    "label_order": [
+      "benign",
+      "pathogenic"
+    ],
+    "rows_actual_columns_predicted": [
+      [
+        88,
+        20
+      ],
+      [
+        14,
+        81
+      ]
+    ]
+  },
+  "logistic_regression_baseline_same_test_split": {
+    "accuracy": 0.6551724137931034,
+    "precision_pathogenic": 0.6404494382022472,
+    "recall_pathogenic": 0.6,
+    "f1_pathogenic": 0.6195652173913043,
+    "roc_auc_pathogenic": 0.7328460038986354
+  },
+  "caveat": "The test split was previously used to report the Logistic Regression baseline. Treat this as a final comparison of the preselected Random Forest, and do not tune model settings on these test results.",
+  "limitations": [
+    "The data is a selected ClinVar subset and may not represent all variants.",
+    "This is an academic prototype and is not validated for clinical use."
+  ]
+}

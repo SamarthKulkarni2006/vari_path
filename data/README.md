@@ -21,3 +21,5 @@ python -m venv .venv
 ```
 
 The training script fits Logistic Regression using the training file, scales only the numeric position feature as part of the training pipeline, evaluates once on the held-out test file, and writes the model to `models/varipath_logistic_regression.joblib` and metrics to `reports/baseline_metrics.json`. The test file is used only for evaluation. Treat these as academic prototype results, not clinically validated predictions.
+
+To fit and evaluate the Random Forest candidate selected from grouped cross-validation, run `.venv\Scripts\python scripts\evaluate_random_forest.py`. This fits on the training split and reports results on the test split in `reports/random_forest_test_results.md` and `.json`, saving the model to `models/varipath_random_forest.joblib`. The test split was previously used for the Logistic Regression baseline report, so do not use these results to tune settings; an independent external dataset would be needed for a fresh evaluation.
