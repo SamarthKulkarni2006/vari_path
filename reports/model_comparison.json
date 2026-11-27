@@ -1,0 +1,126 @@
+{
+  "purpose": "Compare candidate models using training data only; the held-out test set is not loaded.",
+  "scikit_learn_version": "1.9.1",
+  "splitter": "StratifiedGroupKFold",
+  "folds": 5,
+  "random_seed": 42,
+  "training_rows": 811,
+  "unique_variant_groups": 781,
+  "fold_details": [
+    {
+      "fold": 1,
+      "train_rows": 648,
+      "validation_rows": 163,
+      "train_groups": 624,
+      "validation_groups": 157,
+      "shared_groups": 0,
+      "validation_labels": {
+        "benign": 87,
+        "pathogenic": 76
+      }
+    },
+    {
+      "fold": 2,
+      "train_rows": 649,
+      "validation_rows": 162,
+      "train_groups": 624,
+      "validation_groups": 157,
+      "shared_groups": 0,
+      "validation_labels": {
+        "benign": 86,
+        "pathogenic": 76
+      }
+    },
+    {
+      "fold": 3,
+      "train_rows": 649,
+      "validation_rows": 162,
+      "train_groups": 626,
+      "validation_groups": 155,
+      "shared_groups": 0,
+      "validation_labels": {
+        "benign": 86,
+        "pathogenic": 76
+      }
+    },
+    {
+      "fold": 4,
+      "train_rows": 649,
+      "validation_rows": 162,
+      "train_groups": 625,
+      "validation_groups": 156,
+      "shared_groups": 0,
+      "validation_labels": {
+        "benign": 87,
+        "pathogenic": 75
+      }
+    },
+    {
+      "fold": 5,
+      "train_rows": 649,
+      "validation_rows": 162,
+      "train_groups": 625,
+      "validation_groups": 156,
+      "shared_groups": 0,
+      "validation_labels": {
+        "benign": 87,
+        "pathogenic": 75
+      }
+    }
+  ],
+  "models": {
+    "Logistic Regression": {
+      "accuracy": {
+        "mean": 0.7003256835567674,
+        "std": 0.025631823203048607
+      },
+      "balanced_accuracy": {
+        "mean": 0.6981037718594802,
+        "std": 0.026495027456001134
+      },
+      "precision_pathogenic": {
+        "mean": 0.6861352699772545,
+        "std": 0.03568593086009408
+      },
+      "recall_pathogenic": {
+        "mean": 0.6664561403508772,
+        "std": 0.07517345490637495
+      },
+      "f1_pathogenic": {
+        "mean": 0.6729346722616777,
+        "std": 0.03601131201999092
+      },
+      "roc_auc_pathogenic": {
+        "mean": 0.7553890225429921,
+        "std": 0.04371127206929178
+      }
+    },
+    "Random Forest": {
+      "accuracy": {
+        "mean": 0.8594334620919488,
+        "std": 0.01805162173454092
+      },
+      "balanced_accuracy": {
+        "mean": 0.8594456590554171,
+        "std": 0.018276595961176867
+      },
+      "precision_pathogenic": {
+        "mean": 0.8439459720180121,
+        "std": 0.03140791301610584
+      },
+      "recall_pathogenic": {
+        "mean": 0.8597894736842104,
+        "std": 0.0430418351037474
+      },
+      "f1_pathogenic": {
+        "mean": 0.8506286445420332,
+        "std": 0.019750328146479996
+      },
+      "roc_auc_pathogenic": {
+        "mean": 0.9168120166762804,
+        "std": 0.009853957215284101
+      }
+    }
+  },
+  "interpretation_note": "Choose candidates using these training-fold results, then evaluate the chosen approach on the held-out test file. Results are academic and not clinical validation."
+}
