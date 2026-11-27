@@ -1,0 +1,37 @@
+{
+  "model": "Logistic Regression baseline",
+  "scikit_learn_version": "1.9.1",
+  "train_rows": 811,
+  "test_rows": 203,
+  "positive_label": "pathogenic",
+  "input_feature_count": 43,
+  "position_scaling": "StandardScaler fitted inside the training pipeline",
+  "metrics": {
+    "accuracy": 0.6551724137931034,
+    "precision_pathogenic": 0.6404494382022472,
+    "recall_pathogenic": 0.6,
+    "f1_pathogenic": 0.6195652173913043,
+    "roc_auc_pathogenic": 0.7328460038986354
+  },
+  "confusion_matrix": {
+    "label_order": [
+      "benign",
+      "pathogenic"
+    ],
+    "rows_actual_columns_predicted": [
+      [
+        76,
+        32
+      ],
+      [
+        38,
+        57
+      ]
+    ]
+  },
+  "limitations": [
+    "This is an academic baseline evaluated on one held-out split.",
+    "ClinVar labels and this selected dataset may not represent all variants.",
+    "This model is not validated for clinical use."
+  ]
+}

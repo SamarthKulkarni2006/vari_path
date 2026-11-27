@@ -11,3 +11,13 @@ The source has 1,142 rows. The current processing rules produce 1,014 rows and s
 To create reproducible training and test files, run `python scripts/split_clinvar.py`. It groups rows by `gene`, `wild_type`, `position`, and `mutant`, then keeps each identical input group entirely in train or test. With random seed 42, it creates `clinvar_train.csv` (811 rows) and `clinvar_test.csv` (203 rows). Both files retain the same benign/pathogenic ratio as closely as possible. No variant-input groups are shared across the two files. Use the training file to build the model; reserve the test file for final evaluation.
 
 To create numeric model-input files, run `python scripts/encode_clinvar.py`. It one-hot encodes gene, wild-type amino acid, and mutant amino acid; keeps position numeric; and keeps `label` as the target. The encoding categories are fixed from the project scope (TP53, BRCA1, and the 20 standard amino acids). Accessions, variant descriptions, and ClinVar classification text are left out of the model inputs. The script writes `clinvar_train_encoded.csv` and `clinvar_test_encoded.csv`, preserving the train/test separation.
+
+For the first model baseline, create an isolated Python environment and install `requirements-ml.txt`:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements-ml.txt
+.venv\Scripts\python scripts\train_baseline.py
+```
+
+The training script fits Logistic Regression using the training file, scales only the numeric position feature as part of the training pipeline, evaluates once on the held-out test file, and writes the model to `models/varipath_logistic_regression.joblib` and metrics to `reports/baseline_metrics.json`. The test file is used only for evaluation. Treat these as academic prototype results, not clinically validated predictions.
