@@ -1,0 +1,204 @@
+accession,variant_name,gene,wild_type,position,mutant,label,germline_classification
+VCV002758378,NM_000546.6(TP53):c.1031T>G (p.Leu344Arg),TP53,L,344,R,pathogenic,Likely pathogenic
+VCV000237938,NM_000546.6(TP53):c.1009C>G (p.Arg337Gly),TP53,R,337,G,pathogenic,Likely pathogenic
+VCV000142536,NM_000546.6(TP53):c.1009C>T (p.Arg337Cys),TP53,R,337,C,pathogenic,Pathogenic
+VCV000376592,NM_000546.6(TP53):c.857A>T (p.Glu286Val),TP53,E,286,V,pathogenic,Pathogenic
+VCV000183752,NM_000546.6(TP53):c.856G>A (p.Glu286Lys),TP53,E,286,K,pathogenic,Pathogenic/Likely pathogenic
+VCV000420133,NM_000546.6(TP53):c.853G>A (p.Glu285Lys),TP53,E,285,K,pathogenic,Pathogenic/Likely pathogenic
+VCV000376589,NM_000546.6(TP53):c.842A>C (p.Asp281Ala),TP53,D,281,A,pathogenic,Pathogenic/Likely pathogenic
+VCV000376646,NM_000546.6(TP53):c.833C>A (p.Pro278His),TP53,P,278,H,pathogenic,Pathogenic
+VCV000232497,NM_000546.6(TP53):c.833C>T (p.Pro278Leu),TP53,P,278,L,pathogenic,Pathogenic
+VCV000376642,NM_000546.6(TP53):c.832C>T (p.Pro278Ser),TP53,P,278,S,pathogenic,Pathogenic/Likely pathogenic
+VCV000185319,NM_000546.6(TP53):c.827C>G (p.Ala276Gly),TP53,A,276,G,pathogenic,Pathogenic/Likely pathogenic
+VCV000215997,NM_000546.6(TP53):c.824G>A (p.Cys275Tyr),TP53,C,275,Y,pathogenic,Pathogenic/Likely pathogenic
+VCV003147994,NM_000546.6(TP53):c.812A>T (p.Glu271Val),TP53,E,271,V,pathogenic,Likely pathogenic
+VCV000428867,NM_000546.6(TP53):c.800G>C (p.Arg267Pro),TP53,R,267,P,pathogenic,Pathogenic
+VCV000161516,NM_000546.6(TP53):c.797G>A (p.Gly266Glu),TP53,G,266,E,pathogenic,Pathogenic/Likely pathogenic
+VCV000953467,NM_000546.6(TP53):c.794T>A (p.Leu265Gln),TP53,L,265,Q,pathogenic,Pathogenic/Likely pathogenic
+VCV000245777,NM_000546.6(TP53):c.794T>C (p.Leu265Pro),TP53,L,265,P,pathogenic,Pathogenic/Likely pathogenic
+VCV000012356,NM_000546.6(TP53):c.743G>A (p.Arg248Gln),TP53,R,248,Q,pathogenic,Pathogenic
+VCV000376652,NM_000546.6(TP53):c.742C>G (p.Arg248Gly),TP53,R,248,G,pathogenic,Pathogenic/Likely pathogenic
+VCV001758655,NM_000546.6(TP53):c.738G>C (p.Met246Ile),TP53,M,246,I,pathogenic,Likely pathogenic
+VCV000480961,NM_000546.6(TP53):c.738G>A (p.Met246Ile),TP53,M,246,I,pathogenic,Pathogenic/Likely pathogenic
+VCV000012355,NM_000546.6(TP53):c.734G>A (p.Gly245Asp),TP53,G,245,D,pathogenic,Pathogenic/Likely pathogenic
+VCV000372785,NM_000546.6(TP53):c.731G>A (p.Gly244Asp),TP53,G,244,D,pathogenic,Pathogenic/Likely pathogenic
+VCV000182935,NM_000546.6(TP53):c.713G>A (p.Cys238Tyr),TP53,C,238,Y,pathogenic,Pathogenic/Likely pathogenic
+VCV000376577,NM_000546.6(TP53):c.712T>G (p.Cys238Gly),TP53,C,238,G,pathogenic,Pathogenic/Likely pathogenic
+VCV000376576,NM_000546.6(TP53):c.712T>C (p.Cys238Arg),TP53,C,238,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000376636,NM_000546.6(TP53):c.710T>A (p.Met237Lys),TP53,M,237,K,pathogenic,Pathogenic/Likely pathogenic
+VCV000850008,NM_000546.6(TP53):c.695T>A (p.Ile232Asn),TP53,I,232,N,pathogenic,Pathogenic/Likely pathogenic
+VCV000634756,NM_000546.6(TP53):c.695T>G (p.Ile232Ser),TP53,I,232,S,pathogenic,Pathogenic
+VCV000127819,NM_000546.6(TP53):c.659A>G (p.Tyr220Cys),TP53,Y,220,C,pathogenic,Pathogenic
+VCV000376685,NM_000546.6(TP53):c.613T>C (p.Tyr205His),TP53,Y,205,H,pathogenic,Pathogenic/Likely pathogenic
+VCV000376633,NM_000546.6(TP53):c.581T>G (p.Leu194Arg),TP53,L,194,R,pathogenic,Pathogenic
+VCV000482223,NM_000546.6(TP53):c.532C>G (p.His178Asp),TP53,H,178,D,pathogenic,Pathogenic
+VCV000376649,NM_000546.6(TP53):c.523C>G (p.Arg175Gly),TP53,R,175,G,pathogenic,Pathogenic
+VCV000376017,NM_000546.6(TP53):c.518T>C (p.Val173Ala),TP53,V,173,A,pathogenic,Pathogenic/Likely pathogenic
+VCV002446885,NM_000546.6(TP53):c.513G>T (p.Glu171Asp),TP53,E,171,D,pathogenic,Pathogenic
+VCV000376680,NM_000546.6(TP53):c.487T>C (p.Tyr163His),TP53,Y,163,H,pathogenic,Pathogenic
+VCV001026335,NM_000546.6(TP53):c.476C>A (p.Ala159Asp),TP53,A,159,D,pathogenic,Pathogenic/Likely pathogenic
+VCV000142766,NM_000546.6(TP53):c.455C>T (p.Pro152Leu),TP53,P,152,L,pathogenic,Pathogenic
+VCV000376641,NM_000546.6(TP53):c.451C>G (p.Pro151Ala),TP53,P,151,A,pathogenic,Pathogenic
+VCV000012370,NM_000546.6(TP53):c.451C>T (p.Pro151Ser),TP53,P,151,S,pathogenic,Pathogenic/Likely pathogenic
+VCV000804214,NM_000546.6(TP53):c.428T>C (p.Val143Ala),TP53,V,143,A,pathogenic,Pathogenic
+VCV000142657,NM_000546.6(TP53):c.427G>A (p.Val143Met),TP53,V,143,M,pathogenic,Pathogenic/Likely pathogenic
+VCV003893309,NM_000546.6(TP53):c.404G>C (p.Cys135Ser),TP53,C,135,S,pathogenic,Likely pathogenic
+VCV000376563,NM_000546.6(TP53):c.403T>G (p.Cys135Gly),TP53,C,135,G,pathogenic,Pathogenic
+VCV000376560,NM_000546.6(TP53):c.403T>C (p.Cys135Arg),TP53,C,135,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000376625,NM_000546.6(TP53):c.395A>G (p.Lys132Arg),TP53,K,132,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000824232,NM_000546.6(TP53):c.379T>A (p.Ser127Thr),TP53,S,127,T,pathogenic,Likely pathogenic
+VCV000376632,NM_000546.6(TP53):c.332T>A (p.Leu111Gln),TP53,L,111,Q,pathogenic,Pathogenic
+VCV000406597,NM_000546.6(TP53):c.329G>T (p.Arg110Leu),TP53,R,110,L,pathogenic,Pathogenic
+VCV000634784,NM_000546.6(TP53):c.326T>G (p.Phe109Cys),TP53,F,109,C,pathogenic,Likely pathogenic
+VCV000406574,NM_000546.6(TP53):c.313G>C (p.Gly105Arg),TP53,G,105,R,pathogenic,Pathogenic/Likely pathogenic
+VCV002585882,NM_000546.6(TP53):c.1159A>C (p.Thr387Pro),TP53,T,387,P,benign,Likely benign
+VCV000182939,NM_000546.6(TP53):c.1150A>G (p.Met384Val),TP53,M,384,V,benign,Likely benign
+VCV000246221,NM_000546.6(TP53):c.1136G>A (p.Arg379His),TP53,R,379,H,benign,Likely benign
+VCV000230269,NM_000546.6(TP53):c.1120G>C (p.Gly374Arg),TP53,G,374,R,benign,Benign
+VCV003232047,NM_000546.6(TP53):c.1061A>T (p.Gln354Leu),TP53,Q,354,L,benign,Benign
+VCV000142273,NM_000546.6(TP53):c.998G>A (p.Arg333His),TP53,R,333,H,benign,Benign
+VCV000184745,NM_000546.6(TP53):c.997C>T (p.Arg333Cys),TP53,R,333,C,benign,Likely benign
+VCV003972458,NM_000546.6(TP53):c.978A>C (p.Glu326Asp),TP53,E,326,D,benign,Likely benign
+VCV003328169,NM_000546.6(TP53):c.956A>C (p.Lys319Thr),TP53,K,319,T,benign,Likely benign
+VCV002575170,NM_000546.6(TP53):c.952C>T (p.Pro318Ser),TP53,P,318,S,benign,Benign
+VCV000141483,NM_000546.6(TP53):c.892G>A (p.Glu298Lys),TP53,E,298,K,benign,Benign
+VCV000216471,NM_000546.6(TP53):c.851C>T (p.Thr284Ile),TP53,T,284,I,benign,Likely benign
+VCV000231033,NM_000546.6(TP53):c.779C>A (p.Ser260Tyr),TP53,S,260,Y,benign,Likely benign
+VCV000127816,NM_000546.6(TP53):c.572C>G (p.Pro191Arg),TP53,P,191,R,benign,Likely benign
+VCV000230006,NM_000546.6(TP53):c.558T>A (p.Asp186Glu),TP53,D,186,E,benign,Likely benign
+VCV001748280,NM_000546.6(TP53):c.555C>G (p.Ser185Arg),TP53,S,185,R,benign,Likely benign
+VCV003328150,NM_000546.6(TP53):c.547T>C (p.Ser183Pro),TP53,S,183,P,benign,Likely benign
+VCV000184014,NM_000546.6(TP53):c.509C>T (p.Thr170Met),TP53,T,170,M,benign,Likely benign
+VCV001735669,NM_000546.6(TP53):c.386C>A (p.Ala129Asp),TP53,A,129,D,benign,Benign
+VCV000419837,NM_000546.6(TP53):c.353C>T (p.Thr118Ile),TP53,T,118,I,benign,Likely benign
+VCV000140786,NM_000546.5(TP53):c.319T>C (p.Tyr107His),TP53,Y,107,H,benign,Benign
+VCV000140833,NM_000546.6(TP53):c.250G>A (p.Ala84Thr),TP53,A,84,T,benign,Likely benign
+VCV004758197,NM_000546.6(TP53):c.223C>T (p.Pro75Ser),TP53,P,75,S,benign,Likely benign
+VCV003460312,NM_000546.6(TP53):c.218T>A (p.Val73Glu),TP53,V,73,E,benign,Likely benign
+VCV001778944,NM_000546.6(TP53):c.172C>G (p.Pro58Ala),TP53,P,58,A,benign,Likely benign
+VCV001778520,NM_000546.6(TP53):c.170A>T (p.Asp57Val),TP53,D,57,V,benign,Likely benign
+VCV000142562,NM_000546.6(TP53):c.105G>C (p.Leu35Phe),TP53,L,35,F,benign,Likely benign
+VCV000231387,NM_000546.6(TP53):c.28G>C (p.Val10Leu),TP53,V,10,L,benign,Likely benign
+VCV000127806,NM_000546.6(TP53):c.28G>A (p.Val10Ile),TP53,V,10,I,benign,Benign
+VCV000869004,NM_007294.4(BRCA1):c.5522G>T (p.Ser1841Ile),BRCA1,S,1841,I,pathogenic,Likely pathogenic
+VCV000055613,NM_007294.4(BRCA1):c.5522G>A (p.Ser1841Asn),BRCA1,S,1841,N,pathogenic,Likely pathogenic
+VCV000853483,NM_007294.4(BRCA1):c.5509T>A (p.Trp1837Arg),BRCA1,W,1837,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000037679,NM_007294.4(BRCA1):c.5509T>C (p.Trp1837Arg),BRCA1,W,1837,R,pathogenic,Pathogenic
+VCV000868921,NM_007294.4(BRCA1):c.5467G>C (p.Ala1823Pro),BRCA1,A,1823,P,pathogenic,Likely pathogenic
+VCV000868483,NM_007294.4(BRCA1):c.5432A>C (p.Gln1811Pro),BRCA1,Q,1811,P,pathogenic,Likely pathogenic
+VCV000055578,NM_007294.4(BRCA1):c.5432A>G (p.Gln1811Arg),BRCA1,Q,1811,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000037668,NM_007294.4(BRCA1):c.5408G>C (p.Gly1803Ala),BRCA1,G,1803,A,pathogenic,Pathogenic/Likely pathogenic
+VCV000531438,NM_007294.4(BRCA1):c.5363G>C (p.Gly1788Ala),BRCA1,G,1788,A,pathogenic,Likely pathogenic
+VCV000096949,NM_007294.4(BRCA1):c.5339T>G (p.Leu1780Arg),BRCA1,L,1780,R,pathogenic,Likely pathogenic
+VCV000055541,NM_007294.4(BRCA1):c.5339T>C (p.Leu1780Pro),BRCA1,L,1780,P,pathogenic,Pathogenic/Likely pathogenic
+VCV000037656,NM_007294.4(BRCA1):c.5297T>G (p.Ile1766Ser),BRCA1,I,1766,S,pathogenic,Pathogenic
+VCV000801086,NM_007294.4(BRCA1):c.5257A>G (p.Arg1753Gly),BRCA1,R,1753,G,pathogenic,Likely pathogenic
+VCV000055479,NM_007294.4(BRCA1):c.5246C>G (p.Pro1749Arg),BRCA1,P,1749,R,pathogenic,Pathogenic
+VCV000531399,NM_007294.4(BRCA1):c.5236C>G (p.His1746Asp),BRCA1,H,1746,D,pathogenic,Likely pathogenic
+VCV000055416,NM_007294.4(BRCA1):c.5144G>A (p.Ser1715Asn),BRCA1,S,1715,N,pathogenic,Pathogenic
+VCV000055407,NM_007294.4(BRCA1):c.5123C>A (p.Ala1708Glu),BRCA1,A,1708,E,pathogenic,Pathogenic
+VCV000055399,NM_007294.4(BRCA1):c.5098A>G (p.Thr1700Ala),BRCA1,T,1700,A,pathogenic,Likely pathogenic
+VCV000037636,NM_007294.4(BRCA1):c.5096G>A (p.Arg1699Gln),BRCA1,R,1699,Q,pathogenic,Pathogenic
+VCV000055392,NM_007294.4(BRCA1):c.5089T>C (p.Cys1697Arg),BRCA1,C,1697,R,pathogenic,Pathogenic
+VCV000868976,NM_007294.4(BRCA1):c.5062G>T (p.Val1688Phe),BRCA1,V,1688,F,pathogenic,Likely pathogenic
+VCV000433721,NM_007294.4(BRCA1):c.5060T>G (p.Val1687Gly),BRCA1,V,1687,G,pathogenic,Likely pathogenic
+VCV000055365,NM_007294.4(BRCA1):c.5054C>T (p.Thr1685Ile),BRCA1,T,1685,I,pathogenic,Pathogenic
+VCV000055364,NM_007294.4(BRCA1):c.5053A>G (p.Thr1685Ala),BRCA1,T,1685,A,pathogenic,Pathogenic
+VCV000055362,NM_007294.4(BRCA1):c.5045A>T (p.Glu1682Val),BRCA1,E,1682,V,pathogenic,Likely pathogenic
+VCV000868096,NM_007294.4(BRCA1):c.4988T>G (p.Met1663Arg),BRCA1,M,1663,R,pathogenic,Likely pathogenic
+VCV000245697,NM_007294.4(BRCA1):c.4484G>C (p.Arg1495Thr),BRCA1,R,1495,T,pathogenic,Pathogenic
+VCV000037598,NM_007294.4(BRCA1):c.4484G>T (p.Arg1495Met),BRCA1,R,1495,M,pathogenic,Pathogenic
+VCV000054704,NM_007294.4(BRCA1):c.286G>A (p.Asp96Asn),BRCA1,D,96,N,pathogenic,Likely pathogenic
+VCV000054471,NM_007294.4(BRCA1):c.212G>A (p.Arg71Lys),BRCA1,R,71,K,pathogenic,Pathogenic
+VCV000462571,NM_007294.4(BRCA1):c.191G>C (p.Cys64Ser),BRCA1,C,64,S,pathogenic,Pathogenic/Likely pathogenic
+VCV000054400,NM_007294.4(BRCA1):c.191G>A (p.Cys64Tyr),BRCA1,C,64,Y,pathogenic,Pathogenic
+VCV000867317,NM_007294.4(BRCA1):c.190T>A (p.Cys64Ser),BRCA1,C,64,S,pathogenic,Likely pathogenic
+VCV000017661,NM_007294.4(BRCA1):c.181T>G (p.Cys61Gly),BRCA1,C,61,G,pathogenic,Pathogenic
+VCV000054246,NM_007294.4(BRCA1):c.140G>A (p.Cys47Tyr),BRCA1,C,47,Y,pathogenic,Pathogenic
+VCV000267508,NM_007294.4(BRCA1):c.139T>A (p.Cys47Ser),BRCA1,C,47,S,pathogenic,Pathogenic
+VCV000054200,NM_007294.4(BRCA1):c.131G>T (p.Cys44Phe),BRCA1,C,44,F,pathogenic,Pathogenic
+VCV000409353,NM_007294.4(BRCA1):c.121C>A (p.His41Asn),BRCA1,H,41,N,pathogenic,Likely pathogenic
+VCV000054152,NM_007294.4(BRCA1):c.115T>C (p.Cys39Arg),BRCA1,C,39,R,pathogenic,Pathogenic
+VCV000054132,NM_007294.4(BRCA1):c.110C>G (p.Thr37Arg),BRCA1,T,37,R,pathogenic,Pathogenic/Likely pathogenic
+VCV000867804,NM_007294.4(BRCA1):c.104T>C (p.Val35Ala),BRCA1,V,35,A,pathogenic,Likely pathogenic
+VCV000652430,NM_007294.4(BRCA1):c.72T>G (p.Cys24Trp),BRCA1,C,24,W,pathogenic,Pathogenic
+VCV000649351,NM_007294.4(BRCA1):c.70T>G (p.Cys24Gly),BRCA1,C,24,G,pathogenic,Pathogenic/Likely pathogenic
+VCV000055637,NM_007294.4(BRCA1):c.5585A>T (p.His1862Leu),BRCA1,H,1862,L,benign,Benign/Likely benign
+VCV000041833,NM_007294.4(BRCA1):c.5579A>C (p.His1860Pro),BRCA1,H,1860,P,benign,Benign
+VCV000055634,NM_007294.4(BRCA1):c.5576C>G (p.Pro1859Arg),BRCA1,P,1859,R,benign,Benign
+VCV000183951,NM_007294.4(BRCA1):c.5572A>C (p.Ile1858Leu),BRCA1,I,1858,L,benign,Benign
+VCV000864921,NM_007294.4(BRCA1):c.5479A>T (p.Met1827Leu),BRCA1,M,1827,L,benign,Benign
+VCV000868567,NM_007294.4(BRCA1):c.5473G>C (p.Gly1825Arg),BRCA1,G,1825,R,benign,Likely benign
+VCV000868902,NM_007294.4(BRCA1):c.5446A>G (p.Thr1816Ala),BRCA1,T,1816,A,benign,Likely benign
+VCV000867392,NM_007294.4(BRCA1):c.5439T>A (p.Asp1813Glu),BRCA1,D,1813,E,benign,Likely benign
+VCV000055568,NM_007294.4(BRCA1):c.5411T>A (p.Val1804Asp),BRCA1,V,1804,D,benign,Benign
+VCV000865692,NM_007294.4(BRCA1):c.5392T>A (p.Phe1798Ile),BRCA1,F,1798,I,benign,Likely benign
+VCV000865399,NM_007294.4(BRCA1):c.5379G>C (p.Lys1793Asn),BRCA1,K,1793,N,benign,Likely benign
+VCV000055438,NM_007294.4(BRCA1):c.5158A>G (p.Thr1720Ala),BRCA1,T,1720,A,benign,Benign
+VCV000868577,NM_007294.4(BRCA1):c.5060T>C (p.Val1687Ala),BRCA1,V,1687,A,benign,Likely benign
+VCV000868942,NM_007294.4(BRCA1):c.5030C>A (p.Thr1677Asn),BRCA1,T,1677,N,benign,Likely benign
+VCV000867544,NM_007294.4(BRCA1):c.5020A>G (p.Ile1674Val),BRCA1,I,1674,V,benign,Likely benign
+VCV000865536,NM_007294.4(BRCA1):c.5017C>G (p.His1673Asp),BRCA1,H,1673,D,benign,Likely benign
+VCV000868515,NM_007294.4(BRCA1):c.5002T>G (p.Phe1668Val),BRCA1,F,1668,V,benign,Likely benign
+VCV000868862,NM_007294.4(BRCA1):c.4937T>A (p.Val1646Asp),BRCA1,V,1646,D,benign,Likely benign
+VCV000868861,NM_007294.4(BRCA1):c.4936G>T (p.Val1646Phe),BRCA1,V,1646,F,benign,Likely benign
+VCV000865661,NM_007294.4(BRCA1):c.4897A>G (p.Ser1633Gly),BRCA1,S,1633,G,benign,Likely benign
+VCV000868836,NM_007294.4(BRCA1):c.4892G>T (p.Ser1631Ile),BRCA1,S,1631,I,benign,Likely benign
+VCV004539182,NM_007294.4(BRCA1):c.4831G>A (p.Ala1611Thr),BRCA1,A,1611,T,benign,Likely benign
+VCV000037612,NM_007294.4(BRCA1):c.4816A>G (p.Lys1606Glu),BRCA1,K,1606,E,benign,Benign
+VCV003481797,NM_007294.4(BRCA1):c.4804G>C (p.Val1602Leu),BRCA1,V,1602,L,benign,Likely benign
+VCV000055259,NM_007294.4(BRCA1):c.4682C>T (p.Thr1561Ile),BRCA1,T,1561,I,benign,Benign/Likely benign
+VCV003992563,NM_007294.4(BRCA1):c.4628G>A (p.Gly1543Glu),BRCA1,G,1543,E,benign,Likely benign
+VCV000041826,NM_007294.4(BRCA1):c.4535G>T (p.Ser1512Ile),BRCA1,S,1512,I,benign,Benign
+VCV001275856,NM_007294.4(BRCA1):c.4457G>A (p.Ser1486Asn),BRCA1,S,1486,N,benign,Likely benign
+VCV004856539,NM_007294.4(BRCA1):c.4442C>G (p.Ala1481Gly),BRCA1,A,1481,G,benign,Likely benign
+VCV000055111,NM_007294.4(BRCA1):c.4132G>A (p.Val1378Ile),BRCA1,V,1378,I,benign,Benign
+VCV004856582,NM_007294.4(BRCA1):c.4119G>T (p.Glu1373Asp),BRCA1,E,1373,D,benign,Likely benign
+VCV000054775,NM_007294.4(BRCA1):c.3140T>C (p.Val1047Ala),BRCA1,V,1047,A,benign,Likely benign
+VCV003226132,NM_007294.4(BRCA1):c.3128A>G (p.Asn1043Ser),BRCA1,N,1043,S,benign,Likely benign
+VCV000017670,NM_007294.4(BRCA1):c.3119G>A (p.Ser1040Asn),BRCA1,S,1040,N,benign,Benign
+VCV003600337,NM_007294.4(BRCA1):c.3110A>T (p.Lys1037Ile),BRCA1,K,1037,I,benign,Likely benign
+VCV000054711,NM_007294.4(BRCA1):c.2899A>T (p.Thr967Ser),BRCA1,T,967,S,benign,Likely benign
+VCV000037487,NM_007294.4(BRCA1):c.2735A>G (p.Lys912Arg),BRCA1,K,912,R,benign,Likely benign
+VCV004856559,NM_007294.4(BRCA1):c.2645G>C (p.Cys882Ser),BRCA1,C,882,S,benign,Likely benign
+VCV000054613,NM_007294.4(BRCA1):c.2597G>A (p.Arg866His),BRCA1,R,866,H,benign,Benign
+VCV000041811,NM_007294.4(BRCA1):c.2596C>T (p.Arg866Cys),BRCA1,R,866,C,benign,Benign
+VCV004856527,NM_007294.4(BRCA1):c.2572C>G (p.Gln858Glu),BRCA1,Q,858,E,benign,Likely benign
+VCV000091592,NM_007294.4(BRCA1):c.2525A>G (p.Glu842Gly),BRCA1,E,842,G,benign,Benign
+VCV000017681,NM_007294.4(BRCA1):c.2521C>T (p.Arg841Trp),BRCA1,R,841,W,benign,Benign
+VCV004828051,NM_007294.4(BRCA1):c.2500G>A (p.Gly834Arg),BRCA1,G,834,R,benign,Likely benign
+VCV004856538,NM_007294.4(BRCA1):c.2391A>C (p.Glu797Asp),BRCA1,E,797,D,benign,Likely benign
+VCV000054541,NM_007294.4(BRCA1):c.2347A>G (p.Ile783Val),BRCA1,I,783,V,benign,Benign/Likely benign
+VCV000054522,NM_007294.4(BRCA1):c.2286A>T (p.Arg762Ser),BRCA1,R,762,S,benign,Benign
+VCV000125550,NM_007294.4(BRCA1):c.2245G>C (p.Asp749His),BRCA1,D,749,H,benign,Likely benign
+VCV000037455,NM_007294.4(BRCA1):c.2207A>C (p.Glu736Ala),BRCA1,E,736,A,benign,Benign/Likely benign
+VCV000125534,NM_007294.4(BRCA1):c.2077G>T (p.Asp693Tyr),BRCA1,D,693,Y,benign,Benign
+VCV000041808,NM_007294.4(BRCA1):c.2077G>A (p.Asp693Asn),BRCA1,D,693,N,benign,Benign
+VCV000054386,NM_007294.4(BRCA1):c.1897C>A (p.Pro633Thr),BRCA1,P,633,T,benign,Likely benign
+VCV000054371,NM_007294.4(BRCA1):c.1865C>T (p.Ala622Val),BRCA1,A,622,V,benign,Benign
+VCV003256351,NM_007294.4(BRCA1):c.1803C>A (p.His601Gln),BRCA1,H,601,Q,benign,Likely benign
+VCV000054354,NM_007294.4(BRCA1):c.1800C>G (p.Ile600Met),BRCA1,I,600,M,benign,Likely benign
+VCV000054278,NM_007294.4(BRCA1):c.1511G>A (p.Arg504His),BRCA1,R,504,H,benign,Benign
+VCV004856586,NM_007294.4(BRCA1):c.1496C>A (p.Thr499Lys),BRCA1,T,499,K,benign,Likely benign
+VCV000054239,NM_007294.4(BRCA1):c.1393T>G (p.Tyr465Asp),BRCA1,Y,465,D,benign,Likely benign
+VCV004856523,NM_007294.4(BRCA1):c.1178T>C (p.Leu393Ser),BRCA1,L,393,S,benign,Likely benign
+VCV000054143,NM_007294.4(BRCA1):c.1137T>G (p.Ile379Met),BRCA1,I,379,M,benign,Benign/Likely benign
+VCV000054142,NM_007294.4(BRCA1):c.1130G>A (p.Ser377Asn),BRCA1,S,377,N,benign,Likely benign
+VCV001784220,NM_007294.4(BRCA1):c.1073T>C (p.Leu358Pro),BRCA1,L,358,P,benign,Likely benign
+VCV004856540,NM_007294.4(BRCA1):c.1007C>T (p.Thr336Ile),BRCA1,T,336,I,benign,Likely benign
+VCV000184709,NM_007294.4(BRCA1):c.997A>G (p.Thr333Ala),BRCA1,T,333,A,benign,Benign
+VCV004625758,NM_007294.4(BRCA1):c.954T>G (p.His318Gln),BRCA1,H,318,Q,benign,Benign/Likely benign
+VCV004856536,NM_007294.4(BRCA1):c.940G>A (p.Ala314Thr),BRCA1,A,314,T,benign,Likely benign
+VCV001687140,NM_007294.4(BRCA1):c.536A>T (p.Tyr179Phe),BRCA1,Y,179,F,benign,Likely benign
+VCV000055393,NM_007294.4(BRCA1):c.508C>T (p.Arg170Trp),BRCA1,R,170,W,benign,Benign
+VCV000054971,NM_007294.4(BRCA1):c.370A>G (p.Ile124Val),BRCA1,I,124,V,benign,Benign
+VCV000054780,NM_007294.4(BRCA1):c.314A>G (p.Tyr105Cys),BRCA1,Y,105,C,benign,Benign
+VCV000037505,NM_007294.4(BRCA1):c.305C>G (p.Ala102Gly),BRCA1,A,102,G,benign,Benign
+VCV000441388,NM_007294.4(BRCA1):c.268A>G (p.Ile90Val),BRCA1,I,90,V,benign,Likely benign
+VCV000865302,NM_007294.4(BRCA1):c.229A>G (p.Thr77Ala),BRCA1,T,77,A,benign,Likely benign
+VCV000054431,NM_007294.4(BRCA1):c.199G>T (p.Asp67Tyr),BRCA1,D,67,Y,benign,Benign
+VCV000867920,NM_007294.4(BRCA1):c.180G>C (p.Gln60His),BRCA1,Q,60,H,benign,Likely benign
+VCV000865225,NM_007294.4(BRCA1):c.175T>G (p.Ser59Ala),BRCA1,S,59,A,benign,Likely benign
+VCV000868157,NM_007294.4(BRCA1):c.119A>G (p.Asp40Gly),BRCA1,D,40,G,benign,Likely benign
+VCV000868136,NM_007294.4(BRCA1):c.97G>A (p.Glu33Lys),BRCA1,E,33,K,benign,Likely benign
+VCV000868680,NM_007294.4(BRCA1):c.4G>A (p.Asp2Asn),BRCA1,D,2,N,benign,Likely benign
