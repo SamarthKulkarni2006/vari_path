@@ -1,6 +1,7 @@
 """FastAPI service for the saved VariPath Random Forest model."""
 
 from pathlib import Path
+import os
 from typing import Literal
 
 import joblib
@@ -11,8 +12,11 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, field_validator, model_validator
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-MODEL_PATH = PROJECT_ROOT / "models" / "varipath_random_forest.joblib"
+BACKEND_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = BACKEND_DIR.parent
+PROJECT_MODEL_PATH = PROJECT_ROOT / "models" / "varipath_random_forest.joblib"
+SERVICE_MODEL_PATH = BACKEND_DIR / "models" / "varipath_random_forest.joblib"
+MODEL_PATH = SERVICE_MODEL_PATH if os.getenv("VERCEL") else PROJECT_MODEL_PATH
 AMINO_ACIDS = set("ACDEFGHIKLMNPQRSTVWY")
 ALLOWED_GENES = {"BRCA1", "TP53"}
 
@@ -83,11 +87,13 @@ class PredictionResponse(BaseModel):
 
 
 @app.get("/health")
+@app.get("/api/health")
 def health() -> dict[str, str]:
     return {"status": "ok", "modelVersion": model_version}
 
 
 @app.post("/predict", response_model=PredictionResponse)
+@app.post("/api/predict", response_model=PredictionResponse)
 def predict_variant(request: VariantRequest) -> PredictionResponse:
     values = {name: 0 for name in feature_names}
     values[f"gene_{request.gene}"] = 1

@@ -27,6 +27,20 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Keep both terminals running while using the app. If the API uses a different address, set `NEXT_PUBLIC_API_URL` in an ignored `.env.local` file and restart Next.js.
 
+## Deploy to Vercel
+
+The repository includes a `vercel.json` Services configuration for the Next.js frontend and FastAPI backend. Vercel builds them as separate services and routes `/api/*` requests to the prediction API. The backend service has its own `requirements.txt`, Python version setting, and copy of the Random Forest model artifact.
+
+1. Push these deployment changes to GitHub.
+2. In Vercel, choose **Add New... → Project**, import this GitHub repository, and deploy it as a **Services** project if asked for the framework preset.
+3. Let Vercel read the configuration from `vercel.json`; do not set a separate root directory for the whole project.
+4. After deployment, open `https://YOUR-DEPLOYMENT.vercel.app/api/health`. It should return a JSON status of `ok`.
+5. Open the deployment URL and submit the TP53 R248W example to check the end-to-end prediction.
+
+Vercel Services are currently in beta and use Vercel Functions billing. Review the current availability and usage limits for your account before relying on the deployment.
+
+The backend deployment uses `backend/models/varipath_random_forest.joblib`; the training scripts save their artifact under the root `models/` folder. If you retrain the model, copy the newly generated artifact into `backend/models/` before deploying so the hosted API uses the updated model.
+
 ## Model and evaluation
 
 - The saved estimator is `models/varipath_random_forest.joblib`.

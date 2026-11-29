@@ -9,7 +9,8 @@ import { buildHgvs, getAminoAcid } from "./aminoAcids";
 import { getBlosum62 } from "./blosum62";
 
 export const API_BASE_URL = (
-  process.env.NEXT_PUBLIC_API_URL ?? "http://127.0.0.1:8000"
+  process.env.NEXT_PUBLIC_API_URL ??
+  (process.env.NODE_ENV === "production" ? "" : "http://127.0.0.1:8000")
 ).replace(/\/$/, "");
 
 interface ModelPrediction {
@@ -96,7 +97,7 @@ function describeSubstitution(wildType: string, mutant: string) {
 export async function analyzeVariant(query: VariantQuery): Promise<AnalysisResult> {
   let response: Response;
   try {
-    response = await fetch(`${API_BASE_URL}/predict`, {
+    response = await fetch(`${API_BASE_URL}/api/predict`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(query),
