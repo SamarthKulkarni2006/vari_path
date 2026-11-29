@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./tailwind.css";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
@@ -37,6 +38,7 @@ export default function RootLayout({
           {children}
         </main>
         <ToastContainer />
+        <Analytics />
       </body>
     </html>
   );
