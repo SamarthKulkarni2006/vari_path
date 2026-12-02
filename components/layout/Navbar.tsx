@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
-import { Dna, Menu, X, BarChart2 } from "lucide-react";
+import { Dna, Menu, X } from "lucide-react";
 import { useHistory } from "@/hooks/useHistory";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 
@@ -48,8 +48,7 @@ export const Navbar: React.FC = () => {
       label: "History",
       href: "/history",
       badgeCount: !loading && history.length > 0 ? history.length : null
-    },
-    { label: "Analytics", href: "/analytics", icon: BarChart2 }
+    }
   ];
 
   return (
