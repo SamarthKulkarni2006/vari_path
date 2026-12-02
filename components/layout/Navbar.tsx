@@ -89,7 +89,6 @@ export const Navbar: React.FC = () => {
                     : "text-slate-700 dark:text-slate-300 hover:text-slate-950 dark:hover:text-sky-100 hover:bg-sky-100/70 dark:hover:bg-sky-950/70"
                 )}
               >
-                {item.icon && <item.icon className="w-4 h-4 opacity-75" />}
                 <span>{item.label}</span>
                 {item.badgeCount !== null && (
                   <span className="ml-0.5 px-1.5 py-0.2 text-[10px] font-bold rounded-full bg-sky-700 text-white">
@@ -139,7 +138,6 @@ export const Navbar: React.FC = () => {
                 )}
               >
                 <div className="flex items-center gap-2">
-                  {item.icon && <item.icon className="w-4 h-4" />}
                   <span>{item.label}</span>
                 </div>
                 {item.badgeCount !== null && (
