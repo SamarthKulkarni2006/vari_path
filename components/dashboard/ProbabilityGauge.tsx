@@ -107,9 +107,6 @@ export const ProbabilityGauge: React.FC<ProbabilityGaugeProps> = ({
           <span className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
             {animatedProb.toFixed(1)}%
           </span>
-          <span className="block text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 -mt-1">
-            Pathogenic-class model score
-          </span>
         </div>
       </div>
 
