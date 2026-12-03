@@ -22,7 +22,7 @@ export const Disclaimer: React.FC<DisclaimerProps> = ({
     >
       <Info className={clsx("shrink-0 text-slate-400 mt-0.5", compact ? "w-3.5 h-3.5" : "w-4 h-4")} />
       <span>
-        <strong>Research prototype only:</strong> This academic model uses a selected ClinVar subset and has not been clinically validated. Its score is not calibrated and must not guide healthcare decisions.
+        <strong>For research use only:</strong> This model is trained on a selected ClinVar dataset and is not clinically validated or calibrated. Results should not be used for diagnosis or treatment decisions.
       </span>
     </div>
   );

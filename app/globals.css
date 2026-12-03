@@ -89,7 +89,6 @@ main [class*="rounded-xl"][class*="border"] {
 .hero-index { position: absolute; right: 14px; bottom: 12px; color: #6f8980; font-size: 8px; letter-spacing: .16em; }
 .molecule-panel { min-width: 0; position: relative; z-index: 1; align-self: stretch; display: flex; flex-direction: column; justify-content: center; padding: 22px 18px 16px; color: #102a40; border: 1px solid rgba(71, 137, 180, .48); border-radius: 18px; background: linear-gradient(145deg, rgba(255,255,255,.9), rgba(212,235,250,.78)); box-shadow: 0 24px 55px rgba(34, 91, 132, .17), inset 0 1px rgba(255,255,255,.95); }
 .molecule-label { position: absolute; top: 12px; left: 18px; right: 18px; z-index: 3; display: flex; align-items: center; gap: 8px; color: #244a66; font-size: 9px; font-weight: 800; letter-spacing: .15em; }
-.molecule-label > span:last-child { margin-left: auto; color: #365f7b; }
 .molecule-pulse { width: 7px; height: 7px; border-radius: 50%; background: #29b9ee; box-shadow: 0 0 12px #29b9eeaa; }
 .molecule-stage { height: 370px; position: relative; z-index: 1; overflow: hidden; perspective: 900px; isolation: isolate; }
 .molecule-stage::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .4; background: radial-gradient(ellipse at 50% 50%, rgba(84,190,235,.22), transparent 57%), radial-gradient(#6fa8cb 0.8px, transparent .8px); background-size: auto, 17px 17px; mask-image: radial-gradient(ellipse, #000, transparent 75%); }
@@ -134,7 +133,7 @@ main [class*="rounded-xl"][class*="border"] {
 .home-disclaimer > span { color: #53776a; font-size: 8px; font-weight: 750; letter-spacing: .12em; }
 .dark .home-page { --vp-ink: #e2f2ff; --vp-muted: #a8c9e0; --vp-line: #24445d; --vp-accent: #73c9f4; color: var(--vp-ink); }
 .dark .molecule-panel { border-color: rgba(97, 178, 226, .48); background: linear-gradient(145deg, rgba(8,25,41,.92), rgba(9,39,62,.88)); box-shadow: 0 24px 55px rgba(0, 0, 0, .38), inset 0 1px rgba(164,220,250,.12); }
-.dark .molecule-label { color: #acd9f4; }.dark .molecule-label > span:last-child { color: #83b8d8; }.dark .molecule-coordinate { color: #93bfd9; }
+.dark .molecule-label { color: #acd9f4; }.dark .molecule-coordinate { color: #93bfd9; }
 .dark .home-hero { background: transparent; }.dark .home-hero::before { background-image: linear-gradient(#ffffff08 1px, transparent 1px), linear-gradient(90deg, #ffffff08 1px, transparent 1px); }
 .dark .home-hero h1,.dark .section-heading h2,.dark .analyze-heading h2 { color: #e2f2ff; }.dark .home-hero h1 em { color: #78cfff; }.dark .eyebrow,.dark .section-kicker,.dark .hero-description,.dark .hero-meta,.dark .hero-footnote,.dark .section-heading > p,.dark .workflow-item p,.dark .analyze-heading p,.dark .home-disclaimer { color: #a9c6da; }
 .dark .hero-rule,.dark .workflow-grid,.dark .workflow-item + .workflow-item { border-color: #24445d; }.dark .hero-rule { background: #24445d; }.dark .hero-footnote > span:nth-child(1),.dark .hero-footnote > span:nth-child(3) { color: #78cfff; }.dark .workflow-item h3 { color: #d5edff; }.dark .workflow-top,.dark .workflow-top svg { color: #89c7e9; }.dark .analyze-section { background: rgba(8, 22, 36, .94); border-color: #24445d; box-shadow: 0 18px 45px rgba(0,0,0,.24); }.dark .home-disclaimer > span,.dark .back-to-form { color: #78cfff; }

@@ -14,7 +14,7 @@ function MolecularAnimation() {
 
   return (
     <div className="molecule-panel" role="img" aria-label="Slowly rotating three-dimensional protein helix with a highlighted amino acid substitution">
-      <div className="molecule-label"><span className="molecule-pulse" /> GENE → PROTEIN <span>3D MODEL</span></div>
+      <div className="molecule-label"><span className="molecule-pulse" /> GENE → PROTEIN</div>
       <div className="molecule-stage" aria-hidden="true">
         <div className="molecule-halo halo-a" /><div className="molecule-halo halo-b" />
         <div className="molecule-orbit"><i /><i /><i /></div>
@@ -45,7 +45,6 @@ export default function AnalyzePage() {
           <div className="hero-footnote"><span>01</span> INPUT A VARIANT <span className="footnote-line" /> <span>02</span> REVIEW THE EVIDENCE</div>
         </div>
         <MolecularAnimation />
-        <div className="hero-index" aria-hidden="true">VP—01</div>
       </section>
 
       <section className="workflow-section" aria-label="How VariPath works">

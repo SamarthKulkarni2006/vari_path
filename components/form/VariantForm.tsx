@@ -8,7 +8,6 @@ import { FormErrors, FormValues, validateAll, validateGene, validateMutant, vali
 import { useAnalysis } from "@/hooks/useAnalysis";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import { Disclaimer } from "@/components/ui/Disclaimer";
 import { ExampleChips, ExampleVariant } from "./ExampleChips";
 import { LoadingStepper } from "./LoadingStepper";
 
@@ -182,7 +181,7 @@ export const VariantForm: React.FC = () => {
               name="gene"
               type="text"
               autoCapitalize="characters"
-              placeholder="e.g. TP53"
+              placeholder="Enter gene symbol"
               disabled={loading}
               value={values.gene}
               onChange={(e) => handleFieldChange("gene", e.target.value)}
@@ -229,7 +228,7 @@ export const VariantForm: React.FC = () => {
               name="position"
               type="text"
               inputMode="numeric"
-              placeholder="e.g. 248"
+              placeholder="Enter residue position"
               disabled={loading}
               value={values.position}
               onChange={(e) => handleFieldChange("position", e.target.value)}
@@ -258,7 +257,7 @@ export const VariantForm: React.FC = () => {
                 id="desc-position"
                 className="mt-1 text-[11px] text-slate-500 dark:text-slate-400"
               >
-                1-based codon coordinate (1 to 35,000)
+                Protein residue position, counting the first amino acid as 1
               </p>
             )}
           </div>
@@ -393,10 +392,6 @@ export const VariantForm: React.FC = () => {
           </Button>
         </div>
 
-        {/* Disclaimer inside card */}
-        <div className="pt-2">
-          <Disclaimer compact />
-        </div>
       </form>
     </Card>
   );

@@ -68,9 +68,6 @@ export const Navbar: React.FC = () => {
                 <span>Vari</span><em>Path</em>
               </span>
             </div>
-            <p className="text-[11px] text-slate-600 dark:text-slate-300 hidden sm:block -mt-0.5">
-              Missense Variant Research Prototype
-            </p>
           </div>
         </Link>
 
