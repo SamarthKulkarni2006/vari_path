@@ -5,7 +5,6 @@ import Link from "next/link";
 import { Printer, PlusCircle, Calendar, Cpu, Dna, ArrowRight } from "lucide-react";
 import { AnalysisResult } from "@/types/variant";
 import { Button } from "@/components/ui/Button";
-import { Badge } from "@/components/ui/Badge";
 
 export interface VariantSummaryHeaderProps {
   result: AnalysisResult;
@@ -31,13 +30,6 @@ export const VariantSummaryHeader: React.FC<VariantSummaryHeaderProps> = ({ resu
   return (
     <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-200 dark:border-slate-800">
       <div className="space-y-2">
-        <div className="flex items-center gap-2">
-          <Badge variant="brand" size="sm">
-            Research Prototype Result
-          </Badge>
-          <span className="text-xs text-slate-400">ID: {result.id.slice(0, 8)}</span>
-        </div>
-
         {/* Large HGVS title */}
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight flex items-center gap-2">
           <span>{hgvs}</span>

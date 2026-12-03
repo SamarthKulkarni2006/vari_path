@@ -12,8 +12,6 @@ import { VariantSummaryHeader } from "@/components/dashboard/VariantSummaryHeade
 import { VerdictBadge } from "@/components/dashboard/VerdictBadge";
 import { ProbabilityGauge } from "@/components/dashboard/ProbabilityGauge";
 import { RedFlagsSection } from "@/components/dashboard/RedFlagsSection";
-import { FeatureContributionChart } from "@/components/dashboard/FeatureContributionChart";
-import { ClinicalNoteBox } from "@/components/dashboard/ClinicalNoteBox";
 
 export default function ResultsPage() {
   const [result, setResult] = useState<AnalysisResult | null>(null);
@@ -70,7 +68,7 @@ export default function ResultsPage() {
     );
   }
 
-  const { verdict, probability, features, redFlags, contributions, clinicalNote } = result;
+  const { verdict, probability, features, redFlags } = result;
 
   // Background tint based on verdict
   const heroTint =
@@ -130,15 +128,6 @@ export default function ResultsPage() {
         <RedFlagsSection features={features} redFlags={redFlags} />
       </section>
 
-      {/* D) Feature Contribution Chart */}
-      <section className="animate-fade-in stagger-4 print-avoid-break">
-        <FeatureContributionChart contributions={contributions} />
-      </section>
-
-      {/* E) Clinical Note Box & Disclaimer */}
-      <section className="animate-fade-in stagger-5 print-avoid-break">
-        <ClinicalNoteBox clinicalNote={clinicalNote} />
-      </section>
     </div>
   );
 }
