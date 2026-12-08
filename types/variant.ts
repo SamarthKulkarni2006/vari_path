@@ -35,7 +35,7 @@ export interface AnalysisResult {
   query: VariantQuery;
   hgvs: string;
   verdict: Verdict;
-  probability: number; // 0 to 100 (Random Forest pathogenic-class score; not calibrated)
+  probability: number; // 0 to 100 Random Forest pathogenic-class score
   features: BiochemicalFeatures;
   redFlags: RedFlag[];
   contributions: FeatureContribution[];

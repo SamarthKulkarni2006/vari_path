@@ -36,7 +36,7 @@ export default function AnalyzePage() {
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-mark"><Dna size={14} /></span> VARIPATH <span className="eyebrow-divider">/</span> GENOMIC VARIANT EXPLORER</div>
           <h1>Decode the Change.<br /><em>Understand the Risk.</em></h1>
-          <p className="hero-description">Explore how a trained Random Forest baseline classifies selected missense variants. Review its model score alongside biochemical descriptors in an academic prototype.</p>
+          <p className="hero-description">Explore Random Forest assessments of selected missense variants. Review the model score alongside protein sequence context and biochemical properties.</p>
           <div className="hero-actions">
             <InteractiveHoverButton text="Explore a variant" scrollTargetId="analyze" />
             <span className="hero-meta">A research and learning tool</span>

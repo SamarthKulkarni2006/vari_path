@@ -37,6 +37,14 @@ yarn-error.log*
 # vercel
 .vercel
 
+# Local presentation drafts, previews, and build files
+/.presentation-build/
+/deliverables/*.pptx
+
+# Local project reports; keep report documents out of Git
+/deliverables/*.docx
+/VariPath_Project_Report_Chapter1_Expanded.docx
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

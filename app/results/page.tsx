@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import clsx from "clsx";
-import { Dna, ArrowLeft, Sparkles } from "lucide-react";
+import { Dna, ArrowLeft } from "lucide-react";
 import { AnalysisResult } from "@/types/variant";
 import { getLatestResult } from "@/lib/storage";
 import { Button } from "@/components/ui/Button";
@@ -11,7 +11,7 @@ import { Card } from "@/components/ui/Card";
 import { VariantSummaryHeader } from "@/components/dashboard/VariantSummaryHeader";
 import { VerdictBadge } from "@/components/dashboard/VerdictBadge";
 import { ProbabilityGauge } from "@/components/dashboard/ProbabilityGauge";
-import { RedFlagsSection } from "@/components/dashboard/RedFlagsSection";
+import { ProteinSequenceChange } from "@/components/dashboard/ProteinSequenceChange";
 
 export default function ResultsPage() {
   const [result, setResult] = useState<AnalysisResult | null>(null);
@@ -68,7 +68,7 @@ export default function ResultsPage() {
     );
   }
 
-  const { verdict, probability, features, redFlags } = result;
+  const { verdict, probability } = result;
 
   // Background tint based on verdict
   const heroTint =
@@ -77,6 +77,13 @@ export default function ResultsPage() {
       : verdict === "Benign"
       ? "bg-gradient-to-br from-emerald-50/80 via-white to-emerald-50/30 dark:from-emerald-950/20 dark:via-slate-900 dark:to-emerald-950/10 border-emerald-200 dark:border-emerald-900/60"
       : "bg-gradient-to-br from-amber-50/80 via-white to-amber-50/30 dark:from-amber-950/20 dark:via-slate-900 dark:to-amber-950/10 border-amber-200 dark:border-amber-900/60";
+
+  const verdictExplanation =
+    verdict === "Benign"
+      ? "Benign variants are generally considered unlikely to cause disease based on the available evidence for that specific change."
+      : verdict === "Pathogenic"
+      ? "Pathogenic variants have evidence linking the specific genetic change to disease."
+      : "An uncertain classification means current evidence is not sufficient to determine whether the specific variant is disease-related.";
 
   return (
     <div className="space-y-7">
@@ -93,26 +100,21 @@ export default function ResultsPage() {
             <div className="md:col-span-7 space-y-4">
               <VerdictBadge verdict={verdict} probability={probability} />
 
-              <div className="space-y-1.5">
+              <div className="space-y-3">
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight">
-                  {`Random Forest model label: ${verdict}`}
+                  {verdict}
                 </h2>
-                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  The score is the model's pathogenic-class output for this variant. It is not calibrated, clinically validated, or an ACMG/AMP classification; the biochemical descriptors below are context only and are not model explanations.
+                <div className="rounded-xl border border-slate-200/80 bg-white/55 p-4 dark:border-slate-700/80 dark:bg-slate-950/25">
+                  <h3 className="text-sm font-bold text-slate-800 dark:text-slate-100">What does this label mean?</h3>
+                  <p className="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                    {verdictExplanation}
+                  </p>
+                </div>
+                <p className="text-xs leading-relaxed text-slate-500 dark:text-slate-400">
+                  Pathogenic-class score: {probability}%. The Random Forest score summarizes the model&apos;s output for this variant.
                 </p>
               </div>
 
-              {/* Quick Summary Highlights */}
-              <div className="pt-2 flex flex-wrap items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
-                <div className="flex items-center gap-1.5">
-                  <span className="font-semibold">Model:</span>
-                  <span>Random Forest baseline</span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                  <span>Selected ClinVar subset</span>
-                </div>
-              </div>
             </div>
 
             {/* Right Column: Probability Gauge */}
@@ -123,9 +125,9 @@ export default function ResultsPage() {
         </Card>
       </section>
 
-      {/* C) Biochemical Red Flags Section */}
+      {/* C) Schematic of the submitted protein substitution */}
       <section className="animate-fade-in stagger-3 print-avoid-break">
-        <RedFlagsSection features={features} redFlags={redFlags} />
+        <ProteinSequenceChange result={result} />
       </section>
 
     </div>

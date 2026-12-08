@@ -16,7 +16,7 @@ export const Footer: React.FC = () => {
 
           <div className="flex items-center gap-2.5">
             <Badge variant="neutral" size="sm">
-              Random Forest academic prototype
+              Random Forest · ClinVar subset
             </Badge>
           </div>
         </div>
@@ -24,7 +24,7 @@ export const Footer: React.FC = () => {
         <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800/60 flex items-center justify-center gap-2 text-[11px] text-slate-400 text-center">
           <ShieldAlert className="w-3.5 h-3.5 shrink-0 text-amber-500/80" />
           <span>
-            Not clinically validated. Do not use this result for healthcare decisions.
+            Research and education · Individual interpretation depends on clinical evidence and professional review.
           </span>
         </div>
       </div>

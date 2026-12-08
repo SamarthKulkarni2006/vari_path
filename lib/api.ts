@@ -149,7 +149,7 @@ export async function analyzeVariant(query: VariantQuery): Promise<AnalysisResul
     redFlags,
     contributions,
     clinicalNote:
-      "Academic research and learning prototype only. This model was trained on a selected ClinVar dataset and has not been clinically validated. Do not use this result to make healthcare decisions.",
+      "This summary presents the Random Forest result alongside residue-level information for research and learning.",
     modelVersion: body.modelVersion,
     analyzedAt: new Date().toISOString(),
   };

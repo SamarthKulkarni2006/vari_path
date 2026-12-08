@@ -7,9 +7,9 @@ import { SiteBackground } from "@/components/layout/SiteBackground";
 import { ToastContainer } from "@/components/ui/Toast";
 
 export const metadata: Metadata = {
-  title: "VariPath — Missense Variant Research Prototype",
+  title: "VariPath — Missense Variant Analysis",
   description:
-    "Academic prototype using a Random Forest baseline to explore selected ClinVar missense variants. Not clinically validated.",
+    "Explore missense variant classifications, protein sequence context, and residue-level biochemical properties.",
   keywords: [
     "genomics",
     "pathogenicity",
