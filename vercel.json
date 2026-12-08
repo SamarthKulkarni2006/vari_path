@@ -13,7 +13,11 @@
   },
   "rewrites": [
     {
-      "source": "/api/(.*)",
+      "source": "/api/predict",
+      "destination": { "service": "backend" }
+    },
+    {
+      "source": "/api/health",
       "destination": { "service": "backend" }
     },
     {
